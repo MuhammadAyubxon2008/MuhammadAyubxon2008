@@ -1,7 +1,7 @@
 <!-- Animatsion sarlavha (Typing SVG) -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Assalomu+alaykum%2C+men+MuhammadAyubxon!;Full-Stack+Web+Developer;Minimalizm+va+Toza+Kod+tarafdori" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=assalomu+alaykum%2C+men+MuhammadAyubxon!;Full-Stack+Web+Developer;Minimalizm+va+Toza+Kod+tarafdori" alt="Typing SVG" />
   </a>
 </div>
 
