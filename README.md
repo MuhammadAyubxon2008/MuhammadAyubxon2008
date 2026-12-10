@@ -1,7 +1,7 @@
 <!-- Animatsion sarlavha (Typing SVG) -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=assalomu+alaykum%2C+men+MuhammadAyubxon!;Full-Stack+Web+Developer;Minimalizm+va+Toza+Kod+tarafdori" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Assalomu+alaykum%2C+men+MuhammadAyubxon!;Frontend+Developer;Minimalizm+va+Toza+Kod+tarafdori" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,17 +22,17 @@
 
 ### 👨‍💻 Men haqimda
 
-- 🔭 Hozirda zamonaviy **veb-ilovalar va kreativ interfeyslar** yaratish ustida ishlayapman.
-- 💻 Asosiy yo'nalishim: **Frontend & Backend Development**, shuningdek **UI/UX dizayn**.
-- ⚡ Qiziqishlarim: **Minimalistik brending, tizim arxitekturasi va algoritmlar**.
-- 🎯 Maqsadim: *Murakkab muammolarga sodda, tezkor va estetik yechimlar topish.*
+- 🔭 Hozirda zamonaviy **veb-ilovalar va interaktiv interfeyslar** yaratish ustida ishlayapman.
+- 💻 Asosiy yo'nalishim: **Frontend Development** hamda **UI/UX dizayn**.
+- ⚡ Qiziqishlarim: **Minimalistik brending, tizim arxitekturasi va interfeys animatsiyalari**.
+- 🎯 Maqsadim: *Murakkab g'oyalarga sodda, tezkor va estetik frontend yechimlar topish.*
 
 ---
 
 ### 🛠 Texnologiyalar (Tech Stack)
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,cpp,mysql,git,github,vscode,figma&perline=5" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,github,vscode,figma&perline=5" />
 </div>
 
 ---
@@ -41,8 +41,8 @@
 
 | Loyiha | Ta'rif | Texnologiyalar |
 | :--- | :--- | :--- |
-| **[Loyiha Nomi 1](https://github.com/YOUR_GITHUB_USERNAME/repo1)** | Zamonaviy veb-platforma va interaktiv interfeys | `HTML` `CSS` `JS` `PHP` |
-| **[Loyiha Nomi 2](https://github.com/YOUR_GITHUB_USERNAME/repo2)** | Tezkor algoritmik yechim va ma'lumotlar bazasi | `C++` `MySQL` |
+| **[Loyiha Nomi 1](https://github.com/YOUR_GITHUB_USERNAME/repo1)** | Zamonaviy veb-sayt va moslashuvchan interfeys | `HTML` `CSS` `JavaScript` |
+| **[Loyiha Nomi 2](https://github.com/YOUR_GITHUB_USERNAME/repo2)** | Interaktiv veb-ilova va komponentlar tizimi | `TypeScript` `React` `CSS` |
 
 ---
 
