@@ -60,7 +60,3 @@
 </div>
 
 ---
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profil+ko%27rishlar&color=38bdf8&style=flat-square" alt="Profile views" />
-</div>
