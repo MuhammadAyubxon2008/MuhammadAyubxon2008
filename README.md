@@ -69,12 +69,5 @@
 ## ⚡ Faollik
 
 <div align="center">
-
-| Ko'rsatkich | Holat |
-| :--- | :--- |
-| **Profil** | `MuhammadAyubxon2008` |
-| **Yillik faollik** | 27 contributions (2026) |
-| **Asosiy yo'nalish** | Frontend Development & UI/UX |
-| **Animatsiya** | O'chirilgan (xatosiz rejim) |
-
+  <img src="./assets/activity.gif" alt="MuhammadAyubxon2008 faollik animatsiyasi" width="100%" />
 </div>
