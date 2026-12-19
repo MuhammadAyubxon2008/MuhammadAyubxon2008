@@ -64,3 +64,14 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profil+ko%27rishlar&color=38bdf8&style=flat-square" alt="Profile views" />
 </div>
+
+
+## ⚡ Faollik
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/output/snake.svg" />
+    <img alt="Contribution animatsiyasi" src="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/output/snake.svg" width="100%" />
+  </picture>
+</div>
