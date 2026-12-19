@@ -70,8 +70,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MuhammadAyubxon2008&theme=github-dark&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MuhammadAyubxon2008&theme=github&hide_border=true" />
-    <img alt="MuhammadAyubxon2008 faollik grafigi" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MuhammadAyubxon2008&theme=github-dark&hide_border=true" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/main/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="MuhammadAyubxon2008 3D contribution grafigi" src="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
   </picture>
 </div>
