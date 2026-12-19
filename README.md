@@ -37,15 +37,6 @@
 
 ---
 
-### 📌 Tanlangan Loyihalar (Featured Projects)
-
-| Loyiha | Ta'rif | Texnologiyalar |
-| :--- | :--- | :--- |
-| **[Loyiha Nomi 1](https://github.com/YOUR_GITHUB_USERNAME/repo1)** | Zamonaviy veb-sayt va moslashuvchan interfeys | `HTML` `CSS` `JavaScript` |
-| **[Loyiha Nomi 2](https://github.com/YOUR_GITHUB_USERNAME/repo2)** | Interaktiv veb-ilova va komponentlar tizimi | `TypeScript` `React` `CSS` |
-
----
-
 ### 📊 GitHub Statistika
 
 <div align="center">
