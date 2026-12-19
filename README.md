@@ -69,9 +69,12 @@
 ## ⚡ Faollik
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/main/profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/main/profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="MuhammadAyubxon2008 3D contribution grafigi" src="https://raw.githubusercontent.com/MuhammadAyubxon2008/MuhammadAyubxon2008/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
-  </picture>
+
+| Ko'rsatkich | Holat |
+| :--- | :--- |
+| **Profil** | `MuhammadAyubxon2008` |
+| **Yillik faollik** | 27 contributions (2026) |
+| **Asosiy yo'nalish** | Frontend Development & UI/UX |
+| **Animatsiya** | O'chirilgan (xatosiz rejim) |
+
 </div>
